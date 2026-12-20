@@ -111,7 +111,7 @@ Kurulum mesajını görmek için yukarıdaki `install.py` adımını kullan.
 <details>
 <summary>💌 GF’nin BF’ye bıraktığı not</summary>
 
-`10:00` hatırlatma saati. İki rakamın yerini değiştir de [demoda](https://gfbf.vercel.app/#demo) ayna saatine bak. Ben söylemiş olmayayım.
+`10:00` hatırlatma saati. Saati ve dakikayı aynı yap da [demoda](https://gfbf.vercel.app/#demo) ayna saatine bak. Ben söylemiş olmayayım.
 
 </details>
 
