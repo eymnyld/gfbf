@@ -3,6 +3,8 @@
 Python 3.11 ve üzeriyle çalışan günlük WhatsApp mesaj zamanlayıcısı. Örnek
 yapılandırma Türkiye saatiyle her gün 10.00'da bir şablon mesajı gönderir.
 
+[Kurulum sitesi ve demo](https://gfbf.vercel.app/) · [PyPI](https://pypi.org/project/gfbf/)
+
 ## Kurulum
 
 Arşivi aç, `gfbf` klasörüne gir ve çalıştır.
@@ -98,3 +100,54 @@ request'ler sadece paketi derleyip kontrol eder. Yeni yayınlar için
 
 İlk yayın tamamlandıktan sonra `python -m pip install gfbf` ile kurulabilir.
 Kurulum mesajını görmek için yukarıdaki `install.py` adımını kullan.
+
+## 🍨 Dondurmacının arka masası
+
+**G**ünaydın mesajı 10.00’da.  
+**F**ıstıklı külah BF’ye.  
+**B**ir de çilekli, GF’ye.  
+**F**aturayı PyPI’ya yazın.
+
+<details>
+<summary>💌 GF’nin BF’ye bıraktığı not</summary>
+
+`10:00` hatırlatma saati. İki rakamın yerini değiştir de [demoda](https://gfbf.vercel.app/#demo) ayna saatine bak. Ben söylemiş olmayayım.
+
+</details>
+
+<details>
+<summary>🧾 Dondurmacının fişi</summary>
+
+```text
+1 × çilekli külah     GF
+1 × fıstıklı külah    BF
+1 × dört harf         PyPI
+-------------------------
+TOPLAM                gfbf
+```
+
+<details>
+<summary>Fişin arkası 🍒</summary>
+
+> İlişki durumumuz: `paired`.  
+> Külah paylaşma durumumuz: `permission denied`.
+
+Arka kapıdaki parolanın `pip install` sonrasına yazılan dört harf olduğu söyleniyor.
+
+</details>
+</details>
+
+<details>
+<summary>🕹️ Çekmeceden çıkan tuş dizisi</summary>
+
+`↑ ↑ ↓ ↓ ← → ← → B A`  
+Dokunmatik ekrandaysan [sitenin](https://gfbf.vercel.app/) arka kapısına `konami` yaz.
+
+</details>
+
+<!--
+GF: İsim hâlâ boş mu?
+BF: Artık değil.
+Günlük özel: just offer ice cream.
+Son not: Külahların ikisi de seçilince üçüncü bir şey olur.
+-->
