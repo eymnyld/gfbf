@@ -1,1 +1,1 @@
-include gfbf.toml install.py
+include gfbf.toml install.py README.en.md

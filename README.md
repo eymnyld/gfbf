@@ -1,5 +1,7 @@
 # gfbf
 
+Türkçe · [English](README.en.md)
+
 Python 3.11 ve üzeriyle çalışan günlük WhatsApp mesaj zamanlayıcısı. Örnek
 yapılandırma Türkiye saatiyle her gün 10.00'da bir şablon mesajı gönderir.
 
@@ -7,7 +9,13 @@ yapılandırma Türkiye saatiyle her gün 10.00'da bir şablon mesajı gönderir
 
 ## Kurulum
 
-Arşivi aç, `gfbf` klasörüne gir ve çalıştır.
+PyPI’dan kurmak için terminalde çalıştır.
+
+```sh
+pip3 install gfbf
+```
+
+Kurulumda dondurma mesajını görmek için [kurucu arşivini](https://gfbf.vercel.app/assets/gfbf-kurucu.zip) aç, `gfbf` klasörüne gir ve çalıştır.
 
 ```sh
 python3 install.py
@@ -41,15 +49,18 @@ giriş alır.
 ```zsh
 read -rs 'GFBF_WHATSAPP_TOKEN?Meta erişim belirteci: '
 export GFBF_WHATSAPP_TOKEN
-.venv/bin/python -m gfbf run gfbf.toml
+gfbf run gfbf.toml
 ```
 
 Windows PowerShell'de aşağıdaki komutları kullan.
 
 ```powershell
 $env:GFBF_WHATSAPP_TOKEN = (Get-Credential -UserName "Meta" -Message "Erişim belirtecini parola alanına yaz").GetNetworkCredential().Password
-.venv\Scripts\python.exe -m gfbf run gfbf.toml
+gfbf run gfbf.toml
 ```
+
+`install.py` ile kurduysan macOS’ta `source .venv/bin/activate`,
+Windows PowerShell’de `.venv\Scripts\Activate.ps1` ile önce sanal ortamı aç.
 
 Terminali açık tut. Başlatma saati 10.00'u geçtiyse zamanlayıcı o günün mesajını
 hemen dener. Önceki günler atlanır. Aynı işin aynı gün iki kez denenmesini
@@ -103,9 +114,9 @@ Kurulum mesajını görmek için yukarıdaki `install.py` adımını kullan.
 
 ## 🍨 Dondurmacının arka masası
 
-**G**ünaydın mesajı 10.00’da.  
-**F**ıstıklı külah BF’ye.  
-**B**ir de çilekli, GF’ye.  
+**G**ünaydın mesajı 10.00’da.\
+**F**ıstıklı külah BF’ye.\
+**B**ir de çilekli, GF’ye.\
 **F**aturayı PyPI’ya yazın.
 
 <details>
@@ -129,7 +140,7 @@ TOPLAM                gfbf
 <details>
 <summary>Fişin arkası 🍒</summary>
 
-> İlişki durumumuz: `paired`.  
+> İlişki durumumuz: `paired`.\
 > Külah paylaşma durumumuz: `permission denied`.
 
 Arka kapıdaki parolanın `pip install` sonrasına yazılan dört harf olduğu söyleniyor.
@@ -140,7 +151,7 @@ Arka kapıdaki parolanın `pip install` sonrasına yazılan dört harf olduğu s
 <details>
 <summary>🕹️ Çekmeceden çıkan tuş dizisi</summary>
 
-`↑ ↑ ↓ ↓ ← → ← → B A`  
+`↑ ↑ ↓ ↓ ← → ← → B A`\
 Dokunmatik ekrandaysan [sitenin](https://gfbf.vercel.app/) arka kapısına `konami` yaz.
 
 </details>
