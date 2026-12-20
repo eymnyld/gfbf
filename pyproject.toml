@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gfbf"
+version = "0.1.0"
+description = "Schedule daily WhatsApp Cloud API messages"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["tzdata; platform_system == 'Windows'"]
+
+[project.scripts]
+gfbf = "gfbf.__main__:main"
